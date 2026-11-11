@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="WhatToEat.Web/WhatToEat.Web.csproj" />
+  <Project Path="WhatToEat/WhatToEat.csproj" />
+</Solution>
