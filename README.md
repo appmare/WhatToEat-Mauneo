@@ -31,7 +31,7 @@ The phone and desktop heads are still there: `src/WhatToEat` targets `net11.0-an
 2. **`src/WhatToEat/WhatToEat.csproj`** — targets moved to `net11.0-*` with a plain `net11.0` target added (built as a library, so the web host can reference it); the `Microsoft.Maui.Controls.Compatibility` package, which MAUI 11 no longer ships and the app doesn't use, removed.
 3. **`src/WhatToEat/MauiProgram.cs`** — `CreateMauiApp` takes an optional `Action<MauiAppBuilder>` so a host can add
    its own setup. The phone heads call it with no argument, as before.
-4. **`src/WhatToEat.Web/`** (new) — an empty ASP.NET Core project with the `AppMare.Mauneo` package and one line in
+4. **`src/WhatToEat.Web/`** (new) — an empty ASP.NET Core project with the `AppMare.Mauneo.Maui` package and one line in
    `Program.cs`:
 
    ```csharp
