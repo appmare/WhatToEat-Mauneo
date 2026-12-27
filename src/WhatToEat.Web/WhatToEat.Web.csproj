@@ -9,7 +9,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\WhatToEat\WhatToEat.csproj" />
-    <PackageReference Include="AppMare.Mauneo.Maui" Version="1.2.1" />
+    <PackageReference Include="AppMare.Mauneo.Maui" Version="1.2.2" />
   </ItemGroup>
 
   <ItemGroup>
