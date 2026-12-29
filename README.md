@@ -2,10 +2,10 @@
 
 [What to Eat](https://github.com/dotnet/maui-samples/tree/main/10.0/Apps/WhatToEat) is the .NET MAUI recipe sample from Microsoft (MIT): a recipe finder with meal and diet categories, search, and your own recipes, in a Shell with tabs.
 This repository is the same app, moved to **.NET 11 / .NET MAUI 11.0.0**, with one extra project that serves it
-as a website through [Mauneo](https://mauneo.appmare.com). The pages, XAML and C# are the original ones: the
+as a website through [Mauneo](https://mauneo.com). The pages, XAML and C# are the original ones: the
 browser gets real HTML rendered on the server, and every tap runs the app's own code.
 
-**Try it live:** https://live.mauiweb.appmare.com/whattoeat (also in the [Mauneo live gallery](https://mauneo.appmare.com/gallery.html)'s Samples section).
+**Try it live:** https://live.mauiweb.appmare.com/whattoeat (also in the [Mauneo live gallery](https://mauneo.com/gallery.html)'s Samples section).
 
 | Desktop width | Phone width |
 | --- | --- |
@@ -20,7 +20,7 @@ dotnet run --project src/WhatToEat.Web
 ```
 
 Open <http://localhost:5330>. Mauneo is free on localhost, `.local`, `.test` and private hosts; a public
-domain needs a licence (see the [pricing](https://mauneo.appmare.com)).
+domain needs a licence (see the [pricing](https://mauneo.com)).
 
 The phone and desktop heads are still there: `src/WhatToEat` targets `net11.0-android`, `net11.0-ios` and
 `net11.0-maccatalyst` (and Windows on Windows) as before.
